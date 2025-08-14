@@ -75,5 +75,5 @@ Excited to start! Tomorrow: Introduction to Cybersecurity on Cybrary.
 
 ---
 
-*Last updated:* `$(date "+%Y-%m-%d")`
+*Last updated:* `$(date "2025-08-14")`
 Added initial learning journal README
